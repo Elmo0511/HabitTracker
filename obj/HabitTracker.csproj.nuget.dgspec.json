@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj": {}
+    "c:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj": {}
   },
   "projects": {
-    "C:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj": {
+    "c:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
+        "projectUniqueName": "c:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
         "projectName": "HabitTracker",
-        "projectPath": "C:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
+        "projectPath": "c:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
         "packagesPath": "C:\\Users\\shinu\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\obj\\",
+        "outputPath": "c:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\shinu\\AppData\\Roaming\\NuGet\\NuGet.Config"

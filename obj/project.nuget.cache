@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "gcqkpCeJ3A8=",
+  "dgSpecHash": "oZcqVE4pZ68=",
   "success": true,
-  "projectFilePath": "C:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
+  "projectFilePath": "c:\\Users\\shinu\\Desktop\\esperimento\\HabitTracker\\HabitTracker\\HabitTracker.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\shinu\\.nuget\\packages\\microsoft.data.sqlite\\10.0.8\\microsoft.data.sqlite.10.0.8.nupkg.sha512",
     "C:\\Users\\shinu\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.8\\microsoft.data.sqlite.core.10.0.8.nupkg.sha512",
